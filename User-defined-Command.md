@@ -15,7 +15,7 @@ After editing this file, you need to run `!reload` command to reload user-define
 
 ## Format of script file
 
-A line starts with `#` is considered a comment, and any content in this line will be ignored.
+A line starts with `#` is considered a comment, and any content in this line will be ignored. Empty lines will be ignored as well.
 
 A user-defined command contains two lines: the first line is command itself, the second line is a command line that will be executed.
 
