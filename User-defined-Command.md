@@ -32,4 +32,4 @@ Note that if there are spaces in command line's paths, they need to be enclosed 
 
 You can use `%@` in your command line, it is named "active path parameter". It represents the path of current file or directory in the application which you are working on. When the command line is executed, this parameter will be replaced to an actual path.
 
-Note that it is not necessary to enclosed `%@` in double quotation marks, even if the path may contains spaces. RunAnywhere will do this thing automatically.
+Note that it is not necessary to enclose `%@` in double quotation marks, even if the path may contains spaces. RunAnywhere will do this thing automatically.
