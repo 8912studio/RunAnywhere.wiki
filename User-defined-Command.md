@@ -2,7 +2,7 @@
 
 User-defined command is a primary feature of RunAnywhere. You can define a command line as a brief command, and input this command in RunAnywhere to execute the command line.
 
-Beside, RunAnywhere will discover current file or directory from the application which you are now working on(as long as it is supported), and pass its path to your command line, thus make a connection between your command line and the application.
+Besides, RunAnywhere will discover current file or directory from the application which you are now working on(as long as it is supported), and pass its path to your command line, thus make a connection between your command line and the application.
 
 ## Script file
 
