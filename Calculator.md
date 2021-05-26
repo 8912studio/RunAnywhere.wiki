@@ -79,7 +79,7 @@ If `<Base>` is omitted, the result will be shown as decimal by default.
 
 #### Specifying byte length
 
-When non-decimal is specified, you can also specify byte length of integer number in part `<ByteLength>`. These options are supported:
+When non-decimal is specified, you can also specify byte length of integer number in the part `<ByteLength>`. These options are supported:
 
 * `b`, "byte", 1 byte.
 * `w`, "word", 2 bytes.
@@ -94,7 +94,7 @@ If `<ByteLength>` is omitted, 4 bytes will be used by default.
 
 #### Specifying unit
 
-When decimal is specified, you can also specify a unit that the result will converted to in part `<Unit>`. These options are supported:
+When decimal is specified, you can also specify a unit that the result will converted to in the part `<Unit>`. These options are supported:
 
 * `'k`.
 * `'m`.
@@ -105,7 +105,7 @@ For example, result of `10240;'k` will be shown as `10`.
 
 #### Specifying highlight bit
 
-When binary is specified, you can also specify which bit will be highlighted in part `<HighlightBit>`. This part is prefixed with character `^`, and followed by a number. `0` means the first bit, and so on.
+When binary is specified, you can also specify which bit will be highlighted in the part `<HighlightBit>`. This part is prefixed with character `^`, and followed by a number. `0` means the first bit, and so on.
 
 For example, result of `1000;b^1` will be shown as `0b1111101000`, and the second `0` at right will be highlighted.
 
