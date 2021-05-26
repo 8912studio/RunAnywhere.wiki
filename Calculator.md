@@ -98,8 +98,8 @@ When decimal is specified, you can also specify a unit that the result will conv
 
 * `'k`.
 * `'m`.
-* `'g'.
-* `'t'.
+* `'g`.
+* `'t`.
 
 For example, result of `10240;'k` will be shown as `10`.
 
