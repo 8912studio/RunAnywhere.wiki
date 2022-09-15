@@ -76,4 +76,4 @@ For example, consider that a user-defined command `dir` which opens a directory 
 
 ## **Accepting** **in User-defined Command**
 
-When you writing user-defined commands in bundle script file, you almost always need to use an active path variable to accept the delivered active path. For more detail information, see <Format of Bundle File>.
+When you writing user-defined commands in bundle script file, you almost always need to use an active path variable to accept the delivered active path. For more detail information, see [Format of Bundle File](https://github.com/Zplutor/RunAnywhere/wiki/Format-of-Bundle-File).
