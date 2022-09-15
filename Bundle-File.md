@@ -14,4 +14,4 @@ Bundle files with different file names may contain same user-defined commands th
 
 # Format of Bundle File
 
-To learn how to write a bundle file, see <Format of Bundle File>.
+To learn how to write a bundle file, see [Format of Bundle File](https://github.com/Zplutor/RunAnywhere/wiki/Format-of-Bundle-File).
