@@ -98,7 +98,7 @@ When you execute `myapp` in RunAnywhere, it will try to read the registry value 
 
 ## Active Path Variable
 
-An active path variable is a kind of special variable, which is an active path directive surrounded by a pair of curly brackets, such as `{@}` . An active path variable is used to accept the active path delivered to the command. The variable will be replaced to the content of actvie path. For more information about active path and active path directive, see here.
+An active path variable is a kind of special variable, which is an active path directive surrounded by a pair of curly brackets, such as `{@}` . An active path variable is used to accept the active path delivered to the command. The variable will be replaced to the content of actvie path. For more information about active path and active path directive, see [Active Path](https://github.com/Zplutor/RunAnywhere/wiki/Active-Path).
 
 If there are modifiers in the active path directive, the content of active path will be changed by them. This is not conflict with the modifiers that user inputs, it means that both modifers will take effect. 
 
