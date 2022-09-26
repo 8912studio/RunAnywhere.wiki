@@ -11,10 +11,15 @@ RunAnywhere can discover the active path from applications listed below:
 - Windows Explorer
 - Visual Studio 2017/2019
 
-  Note: a Visual Studio extension(included in the installer of RunAnywhere) must be installed.
+  Note: a Visual Studio extension (included in the installer of RunAnywhere) must be installed.
+
 - Everything（[https://www.voidtools.com/](https://www.voidtools.com/)）
 
-  Note: the “Path” column must be set to visible.
+  Note: the “Path” column in Everything must be set to visible.
+
+- Notepad++
+
+  Note: a Notepad++ plugin (included in the installer of RunAnywhere) must be installed.
 
 More applications will be supported in the future.
 
