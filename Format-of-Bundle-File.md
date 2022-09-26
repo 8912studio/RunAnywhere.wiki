@@ -4,15 +4,15 @@ Here is an example that illustrates what a bundle file looks like:
 ; Global properties go at the head of file.
 
 ; A global property.
-CmdExePath=C:\Windows\System32\cmd.exe
+ExplorerPath=C:\Windows\explorer.exe
 
 ; A global property whose value is read from registry.
 GitExePath=HKLM\SOFTWARE\TortoiseGit@ProcPath
 
 ; A user-defined command entry starts with a keyword surrounded by square brackets.
-[cmd]
+[dir]
 ; An entry property defines the command line to be executed.
-Command={CmdExePath} /k "cd {@.}"
+Command={ExplorerPath} {@.}
 
 [diff]
 Command={GitExePath} /command:diff /path:{@}
