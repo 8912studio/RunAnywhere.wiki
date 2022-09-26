@@ -118,3 +118,18 @@ Command=explorer.exe {@..}
 ```
 
 and the active path current is `C:\One\Two\Three\App.exe`. When a user execute `parent @..` in RunAnywhere, the actual executed command line will be `explorer.exe C:\One`.
+
+# Placeholder
+
+Placeholders are used to accept input arguments of the command. A placeholder consists with a `%` character and a `1` to `9` number. The number specifys the index of the referred input argument, starting from 1.
+
+For example, there is a user-defined command like that:
+
+```
+[arg]
+Command=app.exe %3 %2 %1
+```
+
+When a user executes `arg one two three` in RunAnywhere, the actual executed command line will be `app.exe three two one`.
+
+Note that the active path directive is not considered as an input argument even if it appears as the first argument of the command. Use active path variable to accept the active path.
