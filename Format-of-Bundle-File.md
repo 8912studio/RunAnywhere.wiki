@@ -40,7 +40,15 @@ Entry properties specify property values for a user-defined command. The key of 
 
 **Command**
 
-Specifies a command line to be executed when the user-defined command is executed.
+Required. Specifies a command line to be executed when the user-defined command is executed. Variables are supported in this property.
+
+**Description**
+
+Optional. Specifies a brief description of the command, which will be displayed in the suggestion command list. Variables are not supported in this property.
+
+**WorkDir**
+
+Optional. Specifies a working directory path to the command when it is executed. Variables are supported in this property.
 
 # Variable
 
