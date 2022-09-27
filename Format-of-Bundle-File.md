@@ -9,7 +9,7 @@ ExplorerPath=C:\Windows\explorer.exe
 ; A global property whose value is read from registry.
 GitExePath=HKLM\SOFTWARE\TortoiseGit@ProcPath
 
-; A user-defined command entry starts with a keyword surrounded by square brackets.
+; A user-defined command entry starts with a keyword enclosed with square brackets.
 [dir]
 ; An entry property defines the command line to be executed.
 Command={ExplorerPath} {@.}
@@ -34,7 +34,7 @@ See the content blew for more information about global properties and entry prop
 
 An entry defines a user-defined command. It consists of a keyword and entry properties. 
 
-Keyword is a unique identifier of a user-defined command, users input keyword to execute the command in RunAnywhere. Keyword can contain any character except blank characters, and it must be surrounded by a pair of square brackets.  Once a keyword appears, all properties defined behind are belong to its entry, until the next keyword appears. Keyword is case-insensitive.
+Keyword is a unique identifier of a user-defined command, users input keyword to execute the command in RunAnywhere. Keyword can contain any character except blank characters, and it must be enclosed with a pair of square brackets.  Once a keyword appears, all properties defined behind are belong to its entry, until the next keyword appears. Keyword is case-insensitive.
 
 Entry properties specify property values for a user-defined command. The key of an entry property must be one of the pre-defined ones. Pre-defined keys are listed below:
 
@@ -52,7 +52,7 @@ Optional. Specifies a working directory path to the command when it is executed.
 
 # Variable
 
-Variables are used to refer global properties in the values of entry properties. A variable is the key of the referred global property with an optional modifiers suffix, surrounded by a pair of curly brackets. 
+Variables are used to refer global properties in the values of entry properties. A variable is the key of the referred global property with an optional modifiers suffix, enclosed with a pair of curly brackets. 
 
 When an entry property is used, the values of global properties referred by variables will be expanded first, and all variables will be replaced to the expanded content then. The expanding procedure differs according to the type of variable and modifiers.
 
@@ -106,7 +106,7 @@ When you execute `myapp` in RunAnywhere, it will try to read the registry value 
 
 ## Active Path Variable
 
-An active path variable is a kind of special variable, which is an active path directive surrounded by a pair of curly brackets, such as `{@}` . An active path variable is used to accept the active path delivered to the command. The variable will be replaced to the content of actvie path. For more information about active path and active path directive, see [Active Path](https://github.com/Zplutor/RunAnywhere/wiki/Active-Path).
+An active path variable is a kind of special variable, which is an active path directive enclosed with a pair of curly brackets, such as `{@}` . An active path variable is used to accept the active path delivered to the command. The variable will be replaced to the content of actvie path. For more information about active path and active path directive, see [Active Path](https://github.com/Zplutor/RunAnywhere/wiki/Active-Path).
 
 If there are modifiers in the active path directive, the content of active path will be changed by them. This is not conflict with the modifiers that user inputs, it means that both modifers will take effect. 
 
@@ -133,3 +133,29 @@ Command=app.exe %3 %2 %1
 When a user executes `arg one two three` in RunAnywhere, the actual executed command line will be `app.exe three two one`.
 
 Note that the active path directive is not considered as an input argument even if it appears as the first argument of the command. Use active path variable to accept the active path.
+
+# About Spaces
+
+If there are spaces in path or argument in command line, you should use double quotes to enclose them. For example:
+
+```
+[app]
+Command="C:\Program Files\MyApp\MyApp.exe" "C:\My Documents\My File.txt"
+```
+
+If there are spaces in the values of variables and placeholders, and they are not in the range of double quotes, they will be enclosed with double quotes automatically after they are replaced.
+
+For example:
+
+```
+MyApp=C:\Program Files\MyApp\MyApp.exe
+MyFile=C:\My Documents\My File.txt
+
+[app1]
+Command={MyApp} /path={MyFile}
+; "C:\Program Files\MyApp\MyApp.exe" /path="C:\My Documents\My File.txt"
+
+[app2]
+Command="{MyApp}" "/path={MyFile}"
+; "C:\Program Files\MyApp\MyApp.exe" "/path=C:\My Documents\My File.txt"
+```
