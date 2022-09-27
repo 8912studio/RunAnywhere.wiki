@@ -1,4 +1,4 @@
-Here is an example that illustrates what a bundle file looks like:
+A bundle file must use UTF-8 encoding without BOM. Here is an example that illustrates what a bundle file looks like:
 
 ```
 ; Global properties go at the head of file.
