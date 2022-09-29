@@ -93,3 +93,9 @@ If `A` or `AA` is omitted, the opacity is 100%.
 `/a` switch indicates that to reserve the opacity. If the color specified by `color` which opacity is not 100%, it will be transformed to another color which opacity is 100% by default. For example, color #CC000000 will be transformed to #FF333333 and displayed in result. If you want to reserve its original opacity, you can specify `/a` switch. However, the appearance of color will not changed, because its opacity is combined with the white background.
 
 `/d` , `/f` , `/x` switches indicate that to display the color’s RGB value in comma-separated format, and to display each component in integer, float, or hex form respectively. If none of them is specified, hexadecimal format will be used as default.
+
+**Example**
+
+Display the semitransparent color in comma-separated format: `rgb 100,100,100 $0.5`
+
+Display the color in hexadecimal format, and convert it to comma-separated format: `rgb #CCA7B8D9 /d`
