@@ -14,3 +14,7 @@ Visit [this repository](https://github.com/Zplutor/RunAnywhere-Bundles) to downl
 For a full list of built-in commands, see:
 
 - [Built-in Commands](https://github.com/Zplutor/RunAnywhere/wiki/Built-in-Commands) 
+
+For syntax reference of the built-in calcultor, see:
+
+- [Calculator](https://github.com/Zplutor/RunAnywhere/wiki/Calculator)
