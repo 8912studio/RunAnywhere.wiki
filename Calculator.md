@@ -8,6 +8,14 @@ In this article, when describing the syntax, a conventional representation on Wi
 - `[]`, a pair of square brackets means an optional content, anything within brackets is optional. For instance, `[ <ExtendOption> ]` means that the `<ExtendOption>` element is optional.
 - Any other text content is reserved in the expression.
 
+# Sample Usage
+
+Calculate and convert the result to hex: `1024 * 4; x`
+
+Calculate value in KB and convert the result to MB: `512k * 1000 ; 'm`
+
+Convert value to binary and highlight the 4th bit: `0x201f0 ; b ^4`
+
 # Syntax of expression
 
 Expression in calculator is consisted of two parts: math expression and modifier expression, its syntax is shown below:
