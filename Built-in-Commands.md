@@ -42,6 +42,28 @@ Convert current date time to a UNIX timestamp: `date /e`
 
 Convert a UNIX timestamp to human readable string: `date 1664430057`
 
+## hex
+
+Display the active file content in hex and ASCII format.
+
+![屏幕截图 2022-10-27 131331](https://user-images.githubusercontent.com/1822051/198199564-daf12f57-fe9a-4b53-a6d3-6ac1183f417f.png)
+
+**Usage**
+
+```
+hex [position] [length]
+```
+
+`position` specifies the begin position of content to display. The default is 0 if it is omitted.
+
+`length` specifies the length of content to display. It is prefixed with letter `l` or `L`. The default is 128 if it is omitted. The max supported length is 4096. Use two `l` or `L` letters to specify the max length, for example `ll`.
+
+Both `position` and `length` can be in decimal or hexadecimal format. Use `x` or `0x` as prefix for hexadecimal.
+
+**Example**
+
+Display 32 bytes of content started from 8: `hex 8 l32`
+
 ## **md5**
 
 Calculate MD5 hash of the active file or a specified text.
