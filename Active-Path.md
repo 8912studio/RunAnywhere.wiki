@@ -21,6 +21,10 @@ RunAnywhere can discover the active path from applications listed below:
 
   Note: a Notepad++ plugin (included in the installer of RunAnywhere) must be installed.
 
+- Visual Studio Code
+
+  Note: a Visual Studio Code extension (included in the installer of RunAnywhere) must be installed.
+
 More applications will be supported in the future.
 
 # Active Path Directive
