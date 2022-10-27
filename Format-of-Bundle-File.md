@@ -50,6 +50,13 @@ Optional. Specifies a brief description of the command, which will be displayed 
 
 Optional. Specifies a working directory path to the command when it is executed. Variables are supported in this property.
 
+**ShowWindow**
+
+Optional. Specifies the way that how window to be shown when the application specified in Command starts. The effect of this property is depended on how the application handles it. Valid values are listed below:
+
+- Normal. The Window is shown normally, this is the default.
+- Hide. The window is hidden.
+
 # Variable
 
 Variables are used to refer global properties in the values of entry properties. A variable is the key of the referred global property with an optional modifiers suffix, enclosed with a pair of curly brackets. 
