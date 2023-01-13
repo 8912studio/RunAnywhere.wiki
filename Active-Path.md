@@ -9,7 +9,7 @@ RunAnywhere can discover the active path from several supported applications whe
 RunAnywhere can discover the active path from applications listed below:
 
 - Windows Explorer
-- Visual Studio 2017/2019
+- Visual Studio 2017/2019/2022
 
   Note: a Visual Studio extension (included in the installer of RunAnywhere) must be installed.
 
