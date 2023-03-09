@@ -42,11 +42,35 @@ Convert current date time to a UNIX timestamp: `date /e`
 
 Convert a UNIX timestamp to human readable string: `date 1664430057`
 
+## err
+
+Show error message for specified system error code.
+
+<img src="https://user-images.githubusercontent.com/1822051/223926465-d30bd69f-3dca-4ad5-922c-1d2b1905cd7f.png" width="50%" height="50%" />
+
+**Usage**
+
+```cpp
+err <code>
+```
+
+`code` is a value returned by `GetLastError()` function, or a `HRESULT` returned by some COM interfaces. Note that not all COM errors are supported.
+
+`code` can be a signed/unsigned decimal, or a hexadecimal which begins with `x` or `0x`. It will be converted to a 32bit unsigned integer to find the corresponding error message.
+
+**Example**
+
+Show system error code: `err 5`
+
+Show COM error code: `err 0x80070057`
+
+Show COM error code with signed decimal: `err -2147024888`
+
 ## hex
 
 Display the active file content in hex and ASCII format.
 
-![屏幕截图 2022-10-27 131331](https://user-images.githubusercontent.com/1822051/198199564-daf12f57-fe9a-4b53-a6d3-6ac1183f417f.png)
+<img src="https://user-images.githubusercontent.com/1822051/223927152-c3614b76-e7d5-460d-bd9c-f8143517f5a6.png" width="50%" height="50%" />
 
 **Usage**
 
