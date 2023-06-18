@@ -107,6 +107,10 @@ When non-decimal is specified, you can also specify byte length of integer numbe
 
 For example, result of `-1;xb` will be shown as `0xff`; result of `-1;xw` will be shown as `0xffff`.
 
+When decimal is specified, you can use uppercase of these options to interpret the result as an unsigned integer (default is signed integer).
+
+For example, result of `-1;dB` will be shown as `255`; result of `-1;dD` will be shown as `4294967295`.
+
 Note that you must specify `<Base>` firstly if you specify `<ByteLength>`.
 
 If `<ByteLength>` is omitted, 4 bytes will be used by default.
