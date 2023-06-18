@@ -44,9 +44,9 @@ Convert a UNIX timestamp to human readable string: `date 1664430057`
 
 ## err
 
-Show error message for specified system error code.
-
 <img src="https://user-images.githubusercontent.com/1822051/223926465-d30bd69f-3dca-4ad5-922c-1d2b1905cd7f.png" width="50%" height="50%" />
+
+Show error message for specified system error code.
 
 **Usage**
 
@@ -68,9 +68,9 @@ Show COM error code with signed decimal: `err -2147024888`
 
 ## hex
 
-Display the active file content in hex and ASCII format.
-
 <img src="https://user-images.githubusercontent.com/1822051/223927152-c3614b76-e7d5-460d-bd9c-f8143517f5a6.png" width="50%" height="50%" />
+
+Display the active file content in hex and ASCII format.
 
 **Usage**
 
@@ -88,7 +88,23 @@ Both `position` and `length` can be in decimal or hexadecimal format. Use `x` or
 
 Display 32 bytes of content started from 8: `hex 8 l32`
 
+## low
+
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/81ffca42-664e-4e9f-919d-e88114e247e4" width="50%" height="50%" />
+
+Transform all characters in specified text to lowercase.
+
+**Usage**
+
+```
+low <text>
+```
+
+If there are space characters in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text.
+
 ## **md5**
+
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/9661c44a-a1aa-4f32-a9c0-a7aa53ba1105" width="50%" height="50%" />
 
 Calculate MD5 hash of the active file or a specified text.
 
@@ -98,9 +114,9 @@ Calculate MD5 hash of the active file or a specified text.
 md5 [text] [/u8] [/u16] [/c]
 ```
 
-`text` is a string to be calculated. If there are space characters within it, it should be enclosed with double quotes. If `text` is omitted, the active file will be calculated instead.
+`text` is a string to be calculated. If there are space characters in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text. If `text` is omitted, the active file will be calculated instead.
 
-`/u8` , `/u16` switches indicate that which encoding will `text` be used to calculate. They represent UTF-8 and UTF-16 respectively. UTF-8 encoding is default if none of them is specified.
+`/u8` , `/u16` switches indicate that which encoding will be used to calculate `text`. They represent UTF-8 and UTF-16 respectively. UTF-8 encoding is default if none of them is specified.
 
 `/c` switch indicates that to use upper-case to display the result.
 
@@ -145,3 +161,17 @@ If `A` or `AA` is omitted, the opacity is 100%.
 Display the semitransparent color in comma-separated format: `rgb 100,100,100 $0.5`
 
 Display the color in hexadecimal format, and convert it to comma-separated format: `rgb #CCA7B8D9 /d`
+
+## up
+
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/a267c0d8-4a72-4c34-8a4a-4ce7b059fdb6" width="50%" height="50%" />
+
+Transform all characters in specified text to uppercase.
+
+**Usage**
+
+```
+up <text>
+```
+
+If there are space characters in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text.
