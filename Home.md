@@ -3,6 +3,7 @@ Welcome to the wiki page of RunAnywhere. Here are some pages that can help you t
 To learn the key concept of RunAnywhere, see:
 
 - [Active Path](https://github.com/Zplutor/RunAnywhere/wiki/Active-Path)
+- [Text Block](https://github.com/Zplutor/RunAnywhere/wiki/Text-Block)
 
 To learn how to use and write user-defined commands, see:
 
