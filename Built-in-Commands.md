@@ -20,6 +20,32 @@ Reload user-defined commands from bundle files in the bundle depot directory.
 
 # Tool Commands
 
+## **b64**
+
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/bf37ce61-790a-4e9f-b8c7-eaf7393b0f3b" width="50%" height="50%" />
+
+Base64 encode or decode specified text.
+
+**Usage**
+
+```
+b64 <text> [/e] [/d] [/u8] [/u16] [/h]
+```
+
+If there are space characters in text, enclose it in double quotation marks `"`. Or use text block(press ALT+T to insert) to contain arbitrary text.
+
+The command detects if text is a Base64-encoded string, if so, decoding mode is used; otherwise encoding mode is used. You can also use `/e` or `/d` switches to indicate using encoding mode or decoding mode explicitly.
+
+`/u8`, `/u16` switches indicate that which encoding will be used to encode text. They represent UTF-8 and UTF-16 respectively. UTF-8 encoding is default if none of them is specified.
+
+`/h` indicates displaying decoded content in hex format rather than in text.
+
+**Example**
+
+Encode text: `b64 "This is a text."`
+
+Decode text and display result in hex format: `b64 VGhpcyBpcyBhIHRleHQu /h`
+
 ## **date**
 
 <img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/8e9d6284-bcba-456a-9b88-c92ee97f06f7" width="50%" height="50%" />
