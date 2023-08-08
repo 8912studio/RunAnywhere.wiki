@@ -22,6 +22,8 @@ Reload user-defined commands from bundle files in the bundle depot directory.
 
 ## **date**
 
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/8e9d6284-bcba-456a-9b88-c92ee97f06f7" width="50%" height="50%" />
+
 Converts between human readable date time string and UNIX timestamp.
 
 **Usage**
@@ -44,7 +46,7 @@ Convert a UNIX timestamp to human readable string: `date 1664430057`
 
 ## err
 
-<img src="https://user-images.githubusercontent.com/1822051/223926465-d30bd69f-3dca-4ad5-922c-1d2b1905cd7f.png" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/542fcde1-a91a-4015-9992-a0598033dd97" width="50%" height="50%" />
 
 Show error message for specified system error code.
 
@@ -68,7 +70,7 @@ Show COM error code with signed decimal: `err -2147024888`
 
 ## hex
 
-<img src="https://user-images.githubusercontent.com/1822051/223927152-c3614b76-e7d5-460d-bd9c-f8143517f5a6.png" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/fe1101de-16e5-4a54-a3ff-3170e3e2c828" width="50%" height="50%" />
 
 Display the active file content in hex and ASCII format.
 
@@ -90,7 +92,7 @@ Display 32 bytes of content started from 8: `hex 8 l32`
 
 ## low
 
-<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/81ffca42-664e-4e9f-919d-e88114e247e4" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/00e1727b-0ff2-4cbb-bd8f-82b9a3224134" width="50%" height="50%" />
 
 Transform all characters in specified text to lowercase.
 
@@ -104,7 +106,7 @@ If there are space characters in `text`, enclose it in double quotation marks `"
 
 ## **md5**
 
-<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/9661c44a-a1aa-4f32-a9c0-a7aa53ba1105" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/4d07cee2-d877-47c5-9b4d-ec6d5b88fcab" width="50%" height="50%" />
 
 Calculate MD5 hash of the active file or a specified text.
 
@@ -127,6 +129,8 @@ Calculate MD5 of specified text in UTF-16 encoding: `md5 "this is a string" /u16
 Calculate MD5 of the active file, displaying the result in upper-case: `md5 /c`
 
 ## **rgb**
+
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/483cc94f-1d49-42db-af2b-7e46ee9138c1" width="50%" height="50%" />
 
 Display the color specified with RGB value.
 
@@ -164,7 +168,7 @@ Display the color in hexadecimal format, and convert it to comma-separated forma
 
 ## up
 
-<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/a267c0d8-4a72-4c34-8a4a-4ce7b059fdb6" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/c14c65b7-c2cd-4bd5-afcd-9a6e9f8d4f56" width="50%" height="50%" />
 
 Transform all characters in specified text to uppercase.
 
