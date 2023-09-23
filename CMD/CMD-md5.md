@@ -1,6 +1,8 @@
-# MD5 Command
-
 <img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/4d07cee2-d877-47c5-9b4d-ec6d5b88fcab" width="50%" height="50%" />
+
+<br/>
+
+# MD5 Command
 
 Calculate MD5 hash of the active file or a specified text.
 
