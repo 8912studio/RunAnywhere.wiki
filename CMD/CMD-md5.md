@@ -4,7 +4,7 @@
 
 ## MD5 Command
 
-Calculate MD5 hash of the active file or a specified text.
+Calculates MD5 hash of the active file or a specified text.
 
 ### Usage
 
