@@ -9,15 +9,16 @@ Displays the color specified with RGB value.
 ### Usage
 
 ```
-rgb <color> [$<alpha>] [/a] [/d] [/f] [/x]
+rgb <color> [$<alpha>] 
+    [/a] [/d] [/f] [/x]
 ```
 
 `color` is a RGB value which can be one of the two formats:
 
 * Comma-separated format: `R,G,B` or `R,G,B,A`. Components can be following forms:
 
-    - Integers, range from 0 to 255.
-    - Floats, range from 0 to 1.0.
+    - Integer, range from 0 to 255.
+    - Float, range from 0 to 1.0.
     - Hex, range from 0x0 to 0xFF.
 
     All components must be the same form. 
