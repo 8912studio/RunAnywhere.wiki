@@ -2,11 +2,11 @@
 
 <br/>
 
-## MD5 Command
+## `md5`
 
 Calculates MD5 hash of the active file or a specified text.
 
-### Usage
+#### Usage
 
 ```
 md5 [<text>] [/u8] [/u16] [/c]
@@ -18,7 +18,7 @@ md5 [<text>] [/u8] [/u16] [/c]
 
 `/c` switch indicates to use upper-case to display the result.
 
-### Example
+#### Example
 
 Calculate MD5 of specified text in UTF-16 encoding:  
 `md5 "this is a string" /u16`

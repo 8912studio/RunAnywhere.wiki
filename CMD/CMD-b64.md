@@ -2,11 +2,11 @@
 
 <br>
 
-## Base64 Command
+## `b64`
 
 Base64 encodes or decodes a specified text.
 
-**Usage**
+#### Usage
 
 ```
 b64 <text> [/e] [/d] [/u8] [/u16] [/h]
@@ -20,7 +20,7 @@ b64 <text> [/e] [/d] [/u8] [/u16] [/h]
 
 `/h` switch indicates that the decoded content is displayed in hex format rather than in text.
 
-**Example**
+#### Example
 
 Encode a specified text which is in UTF-16:  
 `b64 "This is a text." /u16`

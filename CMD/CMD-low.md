@@ -2,11 +2,11 @@
 
 <br>
 
-## Lower Command
+## `low`
 
 Transforms all characters in a specified text to lowercase.
 
-### Usage
+#### Usage
 
 ```
 low <text>
@@ -14,7 +14,7 @@ low <text>
 
 If there are spaces in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text.
 
-### Example
+#### Example
 
 Transform a specified string to lowercase:  
 `low C:\Windows\SysWOW64`

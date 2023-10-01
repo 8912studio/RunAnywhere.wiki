@@ -2,11 +2,11 @@
 
 <br>
 
-## RGB Command
+## `rgb`
 
 Displays the color specified with RGB value.
 
-### Usage
+#### Usage
 
 ```
 rgb <color> [$<alpha>] 
@@ -33,7 +33,7 @@ rgb <color> [$<alpha>]
 
 `/d`, `/f`, `/x` switches indicate that RGB value of the result color will be displayed in comma-separated format, and each component will be displayed in integer, float, or hex form respectively. If none of them is specified, Hexadecimal format will be used as default.
 
-**Example**
+#### Example
 
 Display the semitransparent color using comma-separated format:  
 `rgb 100,100,100 $0.5`

@@ -2,11 +2,11 @@
 
 <br>
 
-## Error Command
+## `err`
 
 Shows error message for specified system error code.
 
-### Usage
+#### Usage
 
 ```cpp
 err <code>
@@ -16,7 +16,7 @@ err <code>
 
 `code` can be a signed or unsigned decimal integer, or a hexadecimal prefixed with `x` or `0x`. It will be converted to a 32bit unsigned integer to find the corresponding error message.
 
-### Example
+#### Example
 
 Show system error message:  
 `err 5`

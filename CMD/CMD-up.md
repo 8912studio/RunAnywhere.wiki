@@ -2,11 +2,11 @@
 
 <br>
 
-## Upper Command
+## `up`
 
 Transforms all characters in a specified text to uppercase.
 
-### Usage
+#### Usage
 
 ```
 up <text>
@@ -14,7 +14,7 @@ up <text>
 
 If there are spaces in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text.
 
-### Example
+#### Example
 
 Transform a specified string to uppercase:  
 `up C:\Windows\notepad.exe`

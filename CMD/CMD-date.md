@@ -2,11 +2,11 @@
 
 <br>
 
-## Date Command
+## `date`
 
 Converts between human readable date time string and UNIX timestamp.
 
-### Usage
+#### Usage
 
 ```
 date [<timestamp>] [<adjustment>] [/e]
@@ -28,7 +28,7 @@ If unit identifier is omitted, seconds will be used. There can be multiple adjus
 
 `/e` switch indicates that the result is displayed as a UNIX timestamp rather than a human readable string.
 
-**Example**
+#### Example
 
 Dispaly current date time:  
 `date`

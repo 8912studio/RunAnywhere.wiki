@@ -1,10 +1,10 @@
 <img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/fe1101de-16e5-4a54-a3ff-3170e3e2c828" width="50%" height="50%" />
 
-## Hex Command
+## `hex`
 
 Displays content of the active file or a specified text in hex format.
 
-**Usage**
+#### Usage
 
 ```
 hex [<text>] [/u8] [/u16]
@@ -21,7 +21,7 @@ hex [<text>] [/u8] [/u16]
 
 Both `position` and `length` can be in decimal or hexadecimal format. Use `x` or `0x` as prefix for hexadecimal.
 
-**Example**
+#### Example
 
 Display 32 bytes of file content starts from 8:  
 ``hex `8 ~32``
