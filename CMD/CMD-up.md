@@ -4,7 +4,7 @@
 
 ## `up`
 
-Transforms all characters in a specified text to uppercase.
+Transforms all characters in text to uppercase.
 
 #### Usage
 

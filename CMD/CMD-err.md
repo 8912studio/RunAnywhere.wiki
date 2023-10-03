@@ -4,7 +4,7 @@
 
 ## `err`
 
-Shows error message for specified system error code.
+Shows error message for system error code.
 
 #### Usage
 

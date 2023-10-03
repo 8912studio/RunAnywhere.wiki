@@ -4,7 +4,7 @@
 
 ## `low`
 
-Transforms all characters in a specified text to lowercase.
+Transforms all characters in text to lowercase.
 
 #### Usage
 
