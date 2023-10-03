@@ -12,7 +12,7 @@ hex [<text>] [@=<path>]
     [`<position>] [~<length>]
 ```
 
-`text` is the text to be displayed. If there are space characters in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text. If `text` is omitted, the content of active file will be displayed instead.
+`text` is the text to be displayed. If there are spaces in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text. If `text` is omitted, the content of active file will be displayed instead.
 
 `path` prefixed by `@=` is an overriding path which replaces the active path and can be used to specify a file explicitly. If there are spaces in `path`, enclose it in double quotation marks `"`. Or use shortcut (CTRL + 2) to paste an overriding path object from clipboard.
 
