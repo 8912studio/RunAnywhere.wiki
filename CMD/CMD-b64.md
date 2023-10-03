@@ -4,7 +4,7 @@
 
 ## `b64`
 
-Base64 encodes or decodes a specified text.
+Base64 encodes or decodes text.
 
 #### Usage
 
