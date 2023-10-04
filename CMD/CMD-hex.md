@@ -7,14 +7,11 @@ Displays content of file or text in hex format.
 #### Usage
 
 ```
-hex [<text>] [@=<path>]
-    [/u8] [/u16] [/f]
+hex [<text>] [/u8] [/u16] [/f]
     [`<position>] [~<length>]
 ```
 
 `text` is the text to be displayed. If there are spaces in `text`, enclose it in double quotation marks `"`. Or use text block (press ALT+T to insert) to contain arbitrary text. If `text` is omitted, the content of active file will be displayed instead.
-
-`path` prefixed by `@=` is an overriding path which replaces the active path and can be used to specify a file explicitly. If there are spaces in `path`, enclose it in double quotation marks `"`. Or use shortcut (CTRL + 2) to paste an overriding path object from clipboard.
 
 `/u8`, `/u16` switches indicate what encoding `text` uses. They represent UTF-8 and UTF-16 respectively. UTF-8 is default if none of them is specified. If `text` is omitted and one of them is present, the active path will be treated as a text in corresponding encoding rather than a path.
 
@@ -39,6 +36,3 @@ Display the active path in UTF-8:
 
 Display a specified file:  
 `hex C:\Windows\notepad.exe /f`
-
-Display a specified file using overriding path:  
-`hex @="C:\Program Files\RunAnywhere.exe"`
