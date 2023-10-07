@@ -10,8 +10,8 @@ A text block appears as a square in RunAnywhere. Double clicking on the rectangl
 
 There are two ways to insert a text block into RunAnywhere.
 
-- When pasting text into RunAnywhere, if the text is longer than 30 characters or contains line breaks, a text block will be inserted by default. If you want to insert plain text rather than text block anyway, use CTRL + SHIFT + V to paste.
-- Use ALT + T shortcut to insert a text block.
+- When pasting text into RunAnywhere, if the text is longer than 30 characters or contains line breaks, a text block will be inserted by default. If you want to insert plain text rather than text block anyway, use CTRL+SHIFT+V to paste.
+- Use ALT+T shortcut to insert a text block.
 
 # Line Break Styles
 
