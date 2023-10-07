@@ -1,4 +1,4 @@
-<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/78710e52-7476-495c-a7ac-3abef9a93905" width="50%" height="50%" />
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/d6364d6e-2970-4878-ad80-786b5fb71346" width="50%" height="50%" />
 
 <br>
 
