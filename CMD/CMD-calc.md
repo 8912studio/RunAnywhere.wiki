@@ -1,3 +1,7 @@
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/2369f270-6e42-4e6a-a7a0-bdbbdc986691" width="50%" height="50%" />
+
+<br>
+
 # Calculator
 
 Calculates mathematical expression and display the result.
