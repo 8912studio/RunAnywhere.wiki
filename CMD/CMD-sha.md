@@ -1,3 +1,7 @@
+<img src="https://github.com/Zplutor/RunAnywhere/assets/1822051/78710e52-7476-495c-a7ac-3abef9a93905" width="50%" height="50%" />
+
+<br>
+
 ## `sha`
 
 Calculates SHA of file or text.
