@@ -18,4 +18,4 @@ For a full list of built-in commands, see:
 
 For syntax reference of the built-in calculator, see:
 
-- [Calculator](https://github.com/Zplutor/RunAnywhere/wiki/Calculator)
+- [Calculator](https://github.com/Zplutor/RunAnywhere/wiki/CMD-calc)
