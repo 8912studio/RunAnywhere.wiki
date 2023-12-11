@@ -9,7 +9,7 @@ Calculates SHA of file or text.
 #### Usage
 
 ```
-sha [<text>] [/u8] [/u16] [/f]
+sha [<text>] [/u8] [/u16] [/f] [/c]
     [/1] [/256] [/384] [/512]
 ```
 
@@ -18,6 +18,8 @@ sha [<text>] [/u8] [/u16] [/f]
 `/u8`, `/u16` switches indicate what encoding `text` uses. They represent UTF-8 and UTF-16 respectively. UTF-8 is default if none of them is specified. If `text` is omitted and one of them is present, the active path will be treated as a text in corresponding encoding rather than a path.
 
 `/f` switch indicates that `text` is a file path and the file will be calculated.
+
+`/c` switch indicates the result will be shown in upper-case.
 
 `/1`, `/256`, `/384`, `/512` switches indicate which SHA algorithm is used. SHA256 is default if none of them is specified.
 
